@@ -1,6 +1,3 @@
-Afterburner Engine
-==================
-
 # Completed Features
 
 ## Nightfire Texture Loading
