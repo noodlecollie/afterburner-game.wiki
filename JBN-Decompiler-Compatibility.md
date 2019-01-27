@@ -8,7 +8,7 @@ One thing to keep in mind, although 87 or 72 bad solids may sound like a lot, co
 
 Note: There might be a coefficient that works better than the one listed here. Also, when using a coefficient of 1, round-off errors may cause solids to not line up properly. Use a larger coefficient if necessary (such as 10 or 100).
 
-*TODO: What actually is the "coefficient" referred to here?*
+*Note: the coefficient value corresponds to the `Options -> Set Plane Point Coefficient` option in the decompiler.*
 
 # Details
 
