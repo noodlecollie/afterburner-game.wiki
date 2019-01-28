@@ -10,12 +10,7 @@ The following snippets are some sample configurations for building/running the g
     {
         "label": "Configure (Debug)",
         "type": "shell",
-        "command": "./waf configure --disable-vgui --win-style-install --build-type=debug --prefix=build/debug"
-    },
-    {
-        "label": "Clean",
-        "type": "shell",
-        "command": "./waf clean"
+        "command": "rm -rf build && ./waf configure --disable-vgui --win-style-install --build-type=debug --prefix=build/debug"
     },
     {
         "label": "Build and Install",
