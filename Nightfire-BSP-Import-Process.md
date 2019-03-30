@@ -23,8 +23,3 @@ These functions simply use the BSP tree for surface lookup. They could in theory
 Ditch the current conversion method and recompile Nightfire BSPs to a Half-Life-compatible format.
 
 While sidestepping all of the issues above, this method would still require some work with regards to textures. Nightfire textures are provided on the file system as PNGs, so the compile tools would have to be modified to write these texture paths into the BSP instead of WAD textures. The texture path in the BSP textures lump, currently limited to 16 characters, would have to be lengthened, and `vrad.exe` would likely have to be updated to read PNG textures in order to calculate the colour of reflected light rays.
-
-## Links
-
-* [[Nightfire BSP format|Nightfire-BSP-Format]]
-* [[BSP pre-processing step|BSP-Loading]]
