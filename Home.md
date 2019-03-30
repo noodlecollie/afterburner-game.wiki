@@ -22,6 +22,12 @@ Note that at time of writing, there is no differentiation between normal, player
 
 The Nightfire MDL files have a different structure to standard Half-Life MDL files. Some research salvaged from the internet can be found in the `docs` folder in the repo. Nightfire MDL compiler code samples can also be found at https://github.com/x6herbius/nightfire-model-compiler (thanks go to UltimateSniper and Ford).
 
+# Abandoned Features
+
+## Nightfire BSP loading
+
+It turned out that there were some major roadblocks to loading Nightfire BSPs into the engine directly. [This page](Nightfire-BSP-Import-Process) documents the details. Instead, it was decided that the Nightfire BSPs would be better dealt with by recompiling to a tweaked BSP format (as above).
+
 # Useful Resources
 
 * [Compile tools repo](https://github.com/x6herbius/afterburner-compiletools/wiki)
