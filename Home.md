@@ -14,7 +14,7 @@ I'll warn you right now - the ZHLT codebase is one of the worst things I've ever
 * Writing texture paths as strings into the textures lump, in addition to miptex. Miptex are still kept in the lump because lightmaps can be written as miptex textures if certain compile options are set, and it could be useful to allow texture embedding into the BSP moving forward.
 * Some refactoring to the surrounding code to add proper definitions for "special" textures, and an actual class for holding textures instead of a raw byte array (how did anyone get anything done using that??).
 
-Note that at time of righting, there is no differentiation between normal, player, NPC and enemy clips - they are all treated as normal clips. This needs to be fixed in future.
+Note that at time of writing, there is no differentiation between normal, player, NPC and enemy clips - they are all treated as normal clips. This needs to be fixed in future.
 
 # Pending Features
 
