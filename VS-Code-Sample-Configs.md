@@ -10,17 +10,17 @@ The following snippets are some sample configurations for building/running the g
     {
         "label": "Configure (Debug)",
         "type": "shell",
-        "command": "./waf configure --disable-vgui --win-style-install --build-type=debug --prefix=build/debug"
+        "command": "python3 waf configure --disable-vgui --win-style-install --build-type=debug --prefix=build/debug"
     },
     {
         "label": "Configure (Release)",
         "type": "shell",
-        "command": "./waf configure --disable-vgui --win-style-install --build-type=release --prefix=build/release"
+        "command": "python3 waf configure --disable-vgui --win-style-install --build-type=release --prefix=build/release"
     },
     {
         "label": "Clean Build and Install",
         "type": "shell",
-        "command": "./waf clean build install",
+        "command": "python3 waf clean build install",
         "problemMatcher": {
             "owner": "cpp",
             "fileLocation": [
@@ -40,7 +40,7 @@ The following snippets are some sample configurations for building/running the g
     {
         "label": "Incremental Build and Install",
         "type": "shell",
-        "command": "./waf build install",
+        "command": "python3 waf build install",
         "problemMatcher": {
             "owner": "cpp",
             "fileLocation": [
