@@ -84,7 +84,7 @@ The following snippets are some sample configurations for building/running the g
         [
             { "name": "LD_LIBRARY_PATH", "value": "${workspaceFolder}/build/debug" }
         ],
-        "externalConsole": true,
+        "externalConsole": false,
         "MIMode": "gdb",
         "setupCommands": [
             {
