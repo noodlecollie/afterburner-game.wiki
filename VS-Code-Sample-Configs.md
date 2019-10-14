@@ -10,12 +10,17 @@ The following snippets are some sample configurations for building/running the g
     {
         "label": "Configure (Debug)",
         "type": "shell",
-        "command": "rm -rf build && ./waf configure --disable-vgui --win-style-install --build-type=debug --prefix=build/debug"
+        "command": "./waf configure --disable-vgui --win-style-install --build-type=debug --prefix=build/debug"
     },
     {
-        "label": "Build and Install",
+        "label": "Configure (Release)",
         "type": "shell",
-        "command": "./waf build && ./waf install",
+        "command": "./waf configure --disable-vgui --win-style-install --build-type=release --prefix=build/release"
+    },
+    {
+        "label": "Clean Build and Install",
+        "type": "shell",
+        "command": "./waf clean build install",
         "problemMatcher": {
             "owner": "cpp",
             "fileLocation": [
@@ -30,11 +35,64 @@ The following snippets are some sample configurations for building/running the g
                 "severity": 4,
                 "message": 5
             }
-        },
-        "group": {
-            "kind": "build",
-            "isDefault": true
         }
+    },
+    {
+        "label": "Incremental Build and Install",
+        "type": "shell",
+        "command": "./waf build install",
+        "problemMatcher": {
+            "owner": "cpp",
+            "fileLocation": [
+                "relative",
+                "${workspaceFolder}/build"
+            ],
+            "pattern": {
+                "regexp": "^(\\.\\./.*):(\\d+):(\\d+):\\s+(warning|error|fatal error):\\s+(.*)$",
+                "file": 1,
+                "line": 2,
+                "column": 3,
+                "severity": 4,
+                "message": 5
+            }
+        }
+    }
+]
+```
+
+## launch.json
+
+``` json
+"configurations":
+[
+    {
+        "name": "Launch Afterburner",
+        "type": "cppdbg",
+        "request": "launch",
+        "program": "${workspaceFolder}/build/debug/bond",
+        "args":
+        [
+            "-dev", "5",
+            "-toconsole",
+            "-windowed",
+            "-width", "1920",
+            "-height", "1080"
+        ],
+        "stopAtEntry": false,
+        "cwd": "${workspaceFolder}/build/debug",
+        "environment":
+        [
+            { "name": "LD_LIBRARY_PATH", "value": "${workspaceFolder}/build/debug" }
+        ],
+        "externalConsole": true,
+        "MIMode": "gdb",
+        "setupCommands": [
+            {
+                "description": "Enable pretty-printing for gdb",
+                "text": "-enable-pretty-printing",
+                "ignoreFailures": true
+            }
+        ]
     }
 ]
 ```
