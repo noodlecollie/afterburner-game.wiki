@@ -20,7 +20,7 @@ The following snippets are some sample configurations for building/running the g
     {
         "label": "Clean Build and Install",
         "type": "shell",
-        "command": "python3 waf clean build install",
+        "command": "python3 waf clean build install --no-strip",
         "problemMatcher": {
             "owner": "cpp",
             "fileLocation": [
@@ -40,7 +40,7 @@ The following snippets are some sample configurations for building/running the g
     {
         "label": "Incremental Build and Install",
         "type": "shell",
-        "command": "python3 waf build install",
+        "command": "python3 waf build install --no-strip",
         "problemMatcher": {
             "owner": "cpp",
             "fileLocation": [
