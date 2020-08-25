@@ -99,7 +99,7 @@ The following snippets are some sample configurations for building/running the g
 
 ## launch.json (GDB with NativeDebug extension)
 
-```
+``` json
 "configurations":
 [
     {
