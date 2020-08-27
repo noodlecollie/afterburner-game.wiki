@@ -60,7 +60,7 @@ The following snippets are some sample configurations for building/running the g
 ]
 ```
 
-## launch.json
+## launch.json (CppDbg)
 
 ``` json
 "configurations":
@@ -93,6 +93,27 @@ The following snippets are some sample configurations for building/running the g
                 "ignoreFailures": true
             }
         ]
+    }
+]
+```
+
+## launch.json (GDB with NativeDebug extension)
+
+``` json
+"configurations":
+[
+    {
+        "name": "Launch Afterburner",
+        "type": "gdb",
+        "request": "launch",
+        "target": "${workspaceFolder}/build/debug/bond",
+        "arguments": "-dev 5 -toconsole -windowed -width 1920 -height 1080",
+        "cwd": "${workspaceFolder}/build/debug",
+        "valuesFormatting": "parseText",
+        "env":
+        {
+            "LD_LIBRARY_PATH": "${workspaceFolder}/build/debug"
+        }
     }
 ]
 ```
