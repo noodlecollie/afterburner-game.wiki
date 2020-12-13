@@ -79,3 +79,12 @@ Body group 3 (5 sub-models):
         = 4 * 6
         = 24
 ```
+## Submodel Topology
+
+In a Half Life MDL, each body group and its submodels have the following structure:
+
+![alt text](images/HLSubmodel.png "Half Life Submodel Topology")
+
+In a Nightfire MDL, each body group and its submodels have the following structure:
+
+![alt text](images/NFSubmodel.png "Nightfire Submodel Topology")
