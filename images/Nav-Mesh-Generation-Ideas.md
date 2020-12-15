@@ -1,6 +1,3 @@
-Nav Mesh Generation Ideas
-=========================
-
 This research is gathered from the [leaked Source Engine code](https://github.com/TheAlePower/TeamFortress2) from April 2020.
 
 ## How the Source Engine Does Nav Generation
