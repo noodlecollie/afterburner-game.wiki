@@ -155,6 +155,8 @@ CNavMesh::UpdateGeneration()
 	if step for finding light intensity is enabled:
 		CNavMesh::m_generationState = FIND_LIGHT_INTENSITY
 		CNavArea::MakeNewMarker()
+	else:
+		CNavMesh::m_generationState = CUSTOM
 ```
 
 ```
