@@ -2,7 +2,7 @@ The following snippets are some sample configurations for building/running the g
 
 # Linux
 
-## tasks.json
+## tasks.json (TODO: Update this to match Windows)
 
 ``` json
 "tasks":
@@ -113,6 +113,72 @@ The following snippets are some sample configurations for building/running the g
         "env":
         {
             "LD_LIBRARY_PATH": "${workspaceFolder}/build/debug"
+        }
+    }
+]
+```
+
+# Windows
+
+## tasks.json
+
+```
+"tasks":
+[
+    {
+        "label": "Configure (Debug)",
+        "type": "shell",
+        "command": "python waf configure --disable-vgui --win-style-install --build-type=debug --prefix=build/debug --sdl2=\"..\\..\\SDL2-2.0.12\""
+    },
+    {
+        "label": "Configure (Release)",
+        "type": "shell",
+        "command": "python waf configure --disable-vgui --win-style-install --build-type=release --prefix=build/release --sdl2=\"..\\..\\SDL2-2.0.12\""
+    },
+    {
+        "label": "Configure Dedicated Server (Release)",
+        "type": "shell",
+        "command": "python waf configure --dedicated --disable-vgui --win-style-install --build-type=release --prefix=build/release --sdl2=\"..\\..\\SDL2-2.0.12\""
+    },
+    {
+        "label": "Configure + Utils (Debug)",
+        "type": "shell",
+        "command": "python waf configure --disable-vgui --win-style-install --build-type=debug --prefix=build/debug --sdl2=\"..\\..\\SDL2-2.0.12\" --enable-utils"
+    },
+    {
+        "label": "Clean Build and Install",
+        "type": "shell",
+        "command": "python waf clean build install",
+        "problemMatcher": {
+            "owner": "cpp",
+            "fileLocation": "absolute",
+            "pattern": {
+                "regexp": "^(.+)\\((\\d+)\\):\\s+(warning|error)\\s+C\\d+:\\s+(.*)$",
+                "file": 1,
+                "line": 2,
+                "severity": 3,
+                "message": 4
+            }
+        },
+    },
+    {
+        "label": "Incremental Build and Install",
+        "type": "shell",
+        "command": "python waf build install",
+        "problemMatcher": {
+            "owner": "cpp",
+            "fileLocation": "absolute",
+            "pattern": {
+                "regexp": "^(.+)\\((\\d+)\\):\\s+(warning|error)\\s+C\\d+:\\s+(.*)$",
+                "file": 1,
+                "line": 2,
+                "severity": 3,
+                "message": 4
+            }
+        },
+        "group": {
+            "kind": "build",
+            "isDefault": true
         }
     }
 ]
