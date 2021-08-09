@@ -15,11 +15,19 @@ Standard Ronin from the Nightfire PC games, with the following additions:
 * When unscoped, the sniper is not 100% accurate.
 * When scoped, the accuracy of the sniper is dependent on the speed of mouse movements. Jerkier mouse movements decrease accuracy.
 * As in the PC version of Nightfire, the sniper only kills a player who is on full health if they are hit in the head.
+* Each sniper has a barely visible laser pointer beam for aiming, along with a small, more visible sprite projected onto the object that the laser hits.
+* The military sniper has a green laser and creates a loud noise and a big muzzle flash so that it may cause hidden snipers to reveal themselves. The covert sniper has a blue laser, a quiet sound (because of the silencer) and a small muzzle flash.
 
 ## Frinesi Auto 12
 
 * The Frinesi's default fire mode is "pump".
 * The fire mode is toggled with the alt-fire button, rather than the button executing the secondary fire mode directly.
+
+## Q-Specs
+
+* Have a mode which makes sniper lasers much more visible.
+* Are holstered and unholstered quickly (no more PC Nightfire-style BS). They must be holstered manually in order to recharge, so that the holstering animation doesn't interfere with combat.
+* When a recharge is needed, any visual effects are disabled and a dead battery icon flashes in the HUD.
 
 ## Weapons (General)
 
@@ -33,3 +41,4 @@ Standard Ronin from the Nightfire PC games, with the following additions:
 
 * Bots can have difficulties and personalities (a la Counter Strike), including weapon preferences and health modifiers.
 * Bots can have "memory" of certain tactics on certain maps. For example, every time a player places a Ronin, the position of the Ronin (together with how long it's alive/how many kills it gets) can be recorded in a file. The more players play on a map, the more the bots learn about good Ronin placement.
+* Where single player stealth is concerned, bots have a "main" and "peripheral" field of view. If the player becomes visible in their peripheral view, the bot will realise after a certain amount of time (their reaction time) and will try and seek out the player. If the player appears in their main field of view, they will immediately attack the player (or run for an alarm, as appropriate).
