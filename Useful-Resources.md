@@ -16,6 +16,3 @@
 ## IDEs
 * [VS Code Sample Configs](VS-Code-Sample-Configs)
 * [Compiling Visual Studio projects from the command line](https://dmerej.info/blog/post/cmake-visual-studio-and-the-command-line/)
-
-## Deployment
-* [Building App Bundle for Mac](https://stackoverflow.com/questions/1596945/building-osx-app-bundle)
