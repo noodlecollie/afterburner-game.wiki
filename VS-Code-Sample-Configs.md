@@ -2,7 +2,7 @@ The following snippets are some sample configurations for building/running the g
 
 # Linux
 
-## tasks.json (TODO: Update this to match Windows)
+## tasks.json
 
 ``` json
 "tasks":
@@ -10,24 +10,82 @@ The following snippets are some sample configurations for building/running the g
     {
         "label": "Configure (Debug)",
         "type": "shell",
-        "command": "python3 waf configure --disable-vgui --win-style-install --build-type=debug --prefix=build/debug"
+        "command": "python3",
+        "args":
+        [
+            "waf",
+            "configure",
+            "--disable-vgui",
+            "--win-style-install",
+            "--build-type=debug",
+            "--prefix=build/debug"
+        ]
     },
     {
         "label": "Configure (Release)",
         "type": "shell",
-        "command": "python3 waf configure --disable-vgui --win-style-install --build-type=release --prefix=build/release"
+        "command": "python3",
+        "args":
+        [
+            "waf",
+            "configure",
+            "--disable-vgui",
+            "--win-style-install",
+            "--build-type=release",
+            "--prefix=build/release"
+        ]
+    },
+    {
+        "label": "Configure Dedicated Server (Release)",
+        "type": "shell",
+        "command": "python3",
+        "args":
+        [
+            "waf",
+            "configure",
+            "--dedicated",
+            "--disable-vgui",
+            "--win-style-install",
+            "--build-type=release",
+            "--prefix=build/release"
+        ]
+    },
+    {
+        "label": "Configure + Utils (Debug)",
+        "type": "shell",
+        "command": "python3",
+        "args":
+        [
+            "waf",
+            "configure",
+            "--disable-vgui",
+            "--win-style-install",
+            "--build-type=debug",
+            "--prefix=build/debug",
+            "--enable-utils"
+        ]
     },
     {
         "label": "Clean Build and Install",
         "type": "shell",
-        "command": "python3 waf clean build install",
-        "problemMatcher": {
+        "command": "python3",
+        "args":
+        [
+            "waf",
+            "clean",
+            "build",
+            "install"
+        ],
+        "problemMatcher":
+        {
             "owner": "cpp",
-            "fileLocation": [
+            "fileLocation":
+            [
                 "relative",
                 "${workspaceFolder}/build"
             ],
-            "pattern": {
+            "pattern":
+            {
                 "regexp": "^(\\.\\./.*):(\\d+):(\\d+):\\s+(warning|error|fatal error):\\s+(.*)$",
                 "file": 1,
                 "line": 2,
@@ -40,14 +98,23 @@ The following snippets are some sample configurations for building/running the g
     {
         "label": "Incremental Build and Install",
         "type": "shell",
-        "command": "python3 waf build install",
-        "problemMatcher": {
+        "command": "python3",
+        "args":
+        [
+            "waf",
+            "build",
+            "install"
+        ],
+        "problemMatcher":
+        {
             "owner": "cpp",
-            "fileLocation": [
+            "fileLocation":
+            [
                 "relative",
                 "${workspaceFolder}/build"
             ],
-            "pattern": {
+            "pattern":
+            {
                 "regexp": "^(\\.\\./.*):(\\d+):(\\d+):\\s+(warning|error|fatal error):\\s+(.*)$",
                 "file": 1,
                 "line": 2,
@@ -128,31 +195,82 @@ The following snippets are some sample configurations for building/running the g
     {
         "label": "Configure (Debug)",
         "type": "shell",
-        "command": "python waf configure --disable-vgui --win-style-install --build-type=debug --prefix=build/debug --sdl2=\"..\\..\\SDL2-2.0.12\""
+        "command": "python",
+        "args":
+        [
+            "waf",
+            "configure",
+            "--disable-vgui",
+            "--win-style-install",
+            "--build-type=debug",
+            "--prefix=build/debug",
+            "--sdl2=\"..\\..\\SDL2-2.0.12\""
+        ]
     },
     {
         "label": "Configure (Release)",
         "type": "shell",
-        "command": "python waf configure --disable-vgui --win-style-install --build-type=release --prefix=build/release --sdl2=\"..\\..\\SDL2-2.0.12\""
+        "command": "python",
+        "args":
+        [
+            "waf",
+            "configure",
+            "--disable-vgui",
+            "--win-style-install",
+            "--build-type=release",
+            "--prefix=build/release",
+            "--sdl2=\"..\\..\\SDL2-2.0.12\""
+        ]
     },
     {
         "label": "Configure Dedicated Server (Release)",
         "type": "shell",
-        "command": "python waf configure --dedicated --disable-vgui --win-style-install --build-type=release --prefix=build/release --sdl2=\"..\\..\\SDL2-2.0.12\""
+        "command": "python",
+        "args":
+        [
+            "waf",
+            "configure",
+            "--dedicated",
+            "--disable-vgui",
+            "--win-style-install",
+            "--build-type=release",
+            "--prefix=build/release",
+            "--sdl2=\"..\\..\\SDL2-2.0.12\""
+        ]
     },
     {
         "label": "Configure + Utils (Debug)",
         "type": "shell",
-        "command": "python waf configure --disable-vgui --win-style-install --build-type=debug --prefix=build/debug --sdl2=\"..\\..\\SDL2-2.0.12\" --enable-utils"
+        "command": "python",
+        "args":
+        [
+            "waf",
+            "configure",
+            "--disable-vgui",
+            "--win-style-install",
+            "--build-type=debug",
+            "--prefix=build/debug",
+            "--sdl2=\"..\\..\\SDL2-2.0.12\"",
+            "--enable-utils"
+        ]
     },
     {
         "label": "Clean Build and Install",
         "type": "shell",
-        "command": "python waf clean build install",
-        "problemMatcher": {
+        "command": "python",
+        "args":
+        [
+            "waf",
+            "clean",
+            "build",
+            "install"
+        ],
+        "problemMatcher":
+        {
             "owner": "cpp",
             "fileLocation": "absolute",
-            "pattern": {
+            "pattern":
+            {
                 "regexp": "^(.+)\\((\\d+)\\):\\s+(warning|error)\\s+C\\d+:\\s+(.*)$",
                 "file": 1,
                 "line": 2,
@@ -164,11 +282,19 @@ The following snippets are some sample configurations for building/running the g
     {
         "label": "Incremental Build and Install",
         "type": "shell",
-        "command": "python waf build install",
-        "problemMatcher": {
+        "command": "python",
+        "args":
+        [
+            "waf",
+            "build",
+            "install"
+        ],
+        "problemMatcher":
+        {
             "owner": "cpp",
             "fileLocation": "absolute",
-            "pattern": {
+            "pattern":
+            {
                 "regexp": "^(.+)\\((\\d+)\\):\\s+(warning|error)\\s+C\\d+:\\s+(.*)$",
                 "file": 1,
                 "line": 2,
@@ -176,7 +302,8 @@ The following snippets are some sample configurations for building/running the g
                 "message": 4
             }
         },
-        "group": {
+        "group":
+        {
             "kind": "build",
             "isDefault": true
         }
