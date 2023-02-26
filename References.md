@@ -1,5 +1,0 @@
-* [Sound API](Sound-API)
-* [Visual Studio Code Sample Configs](VS-Code-Sample-Configs)
-* [Xash MDL Format](Xash-MDL-Format)
-* [Network Loop](Networking)
-* [Afterburner Additional MDL Features](Nightfire-MDL-conversion-to-Half-Life-format)

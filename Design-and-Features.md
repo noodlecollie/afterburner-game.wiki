@@ -1,5 +1,0 @@
-* [Roadmap](Roadmap)
-* [Design Ideas](Design-Ideas)
-* [Shelved Ideas](Shelved-Ideas)
-* [Nav Mesh Generation Ideas](Nav-Mesh-Generation-Ideas)
-* [Weapon Design Conventions](Weapon-Design-Conventions)

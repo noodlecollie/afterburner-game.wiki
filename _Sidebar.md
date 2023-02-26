@@ -1,5 +1,15 @@
 * [Roadmap](Roadmap)
-* [Design and Features](Design-and-Features)
+* **Design and Features**
+	* [Design Ideas](Design-Ideas)
+	* [Shelved Ideas](Shelved-Ideas)
+	* [Nav Mesh Generation Ideas](Nav-Mesh-Generation-Ideas)
+	* [Weapon Design Conventions](Weapon-Design-Conventions)
+	* [OmniBot Investigation](OmniBot-Investigation)
 * [Resources](Useful-Resources)
-* [References](References)
+* **References**
+	* [Sound API](Sound-API)
+	* [Visual Studio Code Sample Configs](VS-Code-Sample-Configs)
+	* [Xash MDL Format](Xash-MDL-Format)
+	* [Network Loop](Networking)
+	* [Afterburner Additional MDL Features](Nightfire-MDL-conversion-to-Half-Life-format)
 * [Troubleshooting](Troubleshooting)
